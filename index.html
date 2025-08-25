@@ -18,9 +18,16 @@
 <body>
   <header>
     <nav>
-      <div class="left logo"><img src="logo.png" alt="" srcset=""></div>
+      <div class="left ">
+        <svg xmlns="http://www.w3.org/2000/svg" width="40px" height="40px" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+          class="lucide lucide-code">
+          <polyline points="16 18 22 12 16 6"></polyline>
+          <polyline points="8 6 2 12 8 18"></polyline>
+        </svg><span>ShubhamC</span>
+      </div>
       <div class="right">
-        <ul>
+        <ul id="navLinks">
           <li> <a href="#home"> Home </a></li>
           <li> <a href="#about"> About </a></li>
           <li> <a href="#skill"> Skills </a></li>
@@ -28,6 +35,7 @@
           <li> <a href="#contact"> contact </a></li>
         </ul>
       </div>
+      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
     </nav>
   </header>
   <main>
@@ -90,7 +98,8 @@
             <span>CSS</span>
             <span>JavaScript</span>
           </div>
-          <a href="https://github.com/ShubhamChavhan6/Bird-Information/tree/main/birds-info%20Shubham" class="github-link">GitHub</a>
+          <a href="https://github.com/ShubhamChavhan6/Bird-Information/tree/main/birds-info%20Shubham"
+            class="github-link">GitHub</a>
         </div>
         <div class="project-card">
           <div class="project-image"><img src="marksheet.png" alt=""></div>
@@ -230,9 +239,10 @@
 
       <div class="social-links">
         <a href="mailto:shubhamchavhan008@gmail.com" class="social-links-a"> 📧 Email</a>
-        <a href="https://github.com/ShubhamChavhan6" target="_blank"  class="social-links-a">💻 GitHub</a>
-        <a href="https://www.linkedin.com/in/shubham-chavhan-775b3332b/"  class="social-links-a" target="_blank">🔗 LinkedIn</a>
-        <a href="resume.pdf" target="_blank"  class="social-links-a">View My Resume</a>
+        <a href="https://github.com/ShubhamChavhan6" target="_blank" class="social-links-a">💻 GitHub</a>
+        <a href="https://www.linkedin.com/in/shubham-chavhan-775b3332b/" class="social-links-a" target="_blank">🔗
+          LinkedIn</a>
+        <a href="resume.pdf" target="_blank" class="social-links-a">View My Resume</a>
 
       </div>
 
@@ -247,7 +257,18 @@
       strings: ['Web developer', 'Java programer'],
       typeSpeed: 50,
     });
+
+      function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+  }
+document.querySelectorAll("#navLinks a").forEach(link => {
+  link.addEventListener("click", () => {
+    document.getElementById("navLinks").classList.remove("active");
+  });
+});
+
   </script>
+
 </body>
 
 </html>
